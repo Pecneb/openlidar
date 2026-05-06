@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "SI_DRAVA_MARIBOR_MIXED_epsg3794",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::3794" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "SI_DRAVA_MARIBOR_MIXED", "country": "Slovenia", "role": "positive_core", "priority": 2, "dataset_prefix": "s3://open-lidar-data/data/SI/GURS/CLSS_2024/copc/", "dataset_epsg": 3794, "dataset_start": "2024-01-01T00:00:00", "dataset_end": "2024-12-12T00:00:00", "density_pts_m2": 33.66, "center_hint": "Maribor / Drava corridor", "expected_land_cover": "river corridor; urban-edge trees; orchards/vineyards; mixed lowland/foothill vegetation", "why": "Good transition AOI: urban edge + riverine vegetation + foothill/agricultural mosaic." }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 542253.853636522428133, 145738.375875008292496 ], [ 565301.341764858691022, 145942.466898784972727 ], [ 565061.905316114309244, 168172.526886209845543 ], [ 542098.930285336682573, 167968.510737335309386 ], [ 542253.853636522428133, 145738.375875008292496 ] ] ] } }
+]
+}

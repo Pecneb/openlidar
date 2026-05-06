@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "SI_PTUJ_ORCHARD_VINEYARD_CONFUSION_epsg3794",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::3794" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "SI_PTUJ_ORCHARD_VINEYARD_CONFUSION", "country": "Slovenia", "role": "negative_confusion_low_woody_crop", "priority": 3, "dataset_prefix": "s3://open-lidar-data/data/SI/GURS/CLSS_2024/copc/", "dataset_epsg": 3794, "dataset_start": "2024-01-01T00:00:00", "dataset_end": "2024-12-12T00:00:00", "density_pts_m2": 33.66, "center_hint": "Ptuj / Haloze-Drava agricultural-vineyard transition", "expected_land_cover": "vineyards; orchards; low woody crops; field edges; small settlements", "why": "Confusion-control AOI: vineyards/orchards can resemble woody vegetation spectrally but have different height structure." }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 557724.221082322997972, 134749.960561525076628 ], [ 576965.550068014417775, 134962.595921101979911 ], [ 576782.860180670511909, 149411.770499561913311 ], [ 557587.209343994618393, 149199.181330605410039 ], [ 557724.221082322997972, 134749.960561525076628 ] ] ] } }
+]
+}

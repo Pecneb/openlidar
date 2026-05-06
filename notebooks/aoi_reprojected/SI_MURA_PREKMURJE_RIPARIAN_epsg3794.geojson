@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "SI_MURA_PREKMURJE_RIPARIAN_epsg3794",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::3794" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "SI_MURA_PREKMURJE_RIPARIAN", "country": "Slovenia", "role": "positive_core", "priority": 1, "dataset_prefix": "s3://open-lidar-data/data/SI/GURS/CLSS_2024/copc/", "dataset_epsg": 3794, "dataset_start": "2024-01-01T00:00:00", "dataset_end": "2024-12-12T00:00:00", "density_pts_m2": 33.66, "center_hint": "Mura River / Murska Sobota / Prekmurje", "expected_land_cover": "riparian forest; field boundaries; tree rows; agricultural mosaic; villages", "why": "Best Hungary-like starter AOI: lowland Pannonian-like landscape with riverine vegetation and agricultural mosaic." }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 580592.433263466344215, 151684.554948679171503 ], [ 603618.649738211650401, 152034.426110117696226 ], [ 603238.011589376721531, 174264.473952474072576 ], [ 580296.401344170793891, 173914.735779211856425 ], [ 580592.433263466344215, 151684.554948679171503 ] ] ] } }
+]
+}

@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "SI_MARIBOR_URBAN_EDGE_NEGATIVE_epsg3794",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::3794" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "SI_MARIBOR_URBAN_EDGE_NEGATIVE", "country": "Slovenia", "role": "negative_urban_edge", "priority": 2, "dataset_prefix": "s3://open-lidar-data/data/SI/GURS/CLSS_2024/copc/", "dataset_epsg": 3794, "dataset_start": "2024-01-01T00:00:00", "dataset_end": "2024-12-12T00:00:00", "density_pts_m2": 33.66, "center_hint": "Maribor urban/suburban edge", "expected_land_cover": "buildings; roads; urban trees; parks; industrial/settlement surfaces", "why": "Negative/confusion AOI: prevents buildings and urban surfaces from being interpreted as canopy." }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 546036.017828365438618, 153546.772195622324944 ], [ 555243.198486157460138, 153623.733679611235857 ], [ 555162.059753800160252, 162515.787607722915709 ], [ 545968.403224126435816, 162438.837491702288389 ], [ 546036.017828365438618, 153546.772195622324944 ] ] ] } }
+]
+}

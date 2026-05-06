@@ -216,3 +216,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# OpenLiDAR local data and generated heavy artifacts
+downloads/
+indexes/
+*.laz
+*.copc.laz
+*.tif
+*.tiff
+*.gpkg
+poland_2023.csv
+slovenia_2024.csv

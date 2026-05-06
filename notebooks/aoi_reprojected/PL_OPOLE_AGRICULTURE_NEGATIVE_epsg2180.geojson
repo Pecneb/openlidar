@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "PL_OPOLE_AGRICULTURE_NEGATIVE_epsg2180",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::2180" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "PL_OPOLE_AGRICULTURE_NEGATIVE", "country": "Poland", "role": "negative_agriculture", "priority": 4, "dataset_prefix": "s3://open-lidar-data/data/PL/GUGiK/Skaning_laserowy_2023/copc/", "dataset_epsg": 2180, "dataset_start": "2023-01-01T00:00:00", "dataset_end": "2023-12-31T00:00:00", "density_pts_m2": 21.3, "center_hint": "Opole region agricultural control", "expected_land_cover": "fields; roads; villages; sparse windbreak/tree rows", "why": "Pairs with the Opole positive mosaic AOI and gives local negative samples in the same regional conditions." }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 411283.07028334250208, 287734.695853466168046 ], [ 432574.708423943084199, 287419.466363959014416 ], [ 432788.129089223803021, 304093.224245676770806 ], [ 411563.900447983352933, 304408.13398499507457 ], [ 411283.07028334250208, 287734.695853466168046 ] ] ] } }
+]
+}

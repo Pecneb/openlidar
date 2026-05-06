@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "PL_CENTRAL_POLAND_AGRICULTURE_NEGATIVE_epsg2180",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::2180" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "PL_CENTRAL_POLAND_AGRICULTURE_NEGATIVE", "country": "Poland", "role": "negative_agriculture", "priority": 5, "dataset_prefix": "s3://open-lidar-data/data/PL/GUGiK/Skaning_laserowy_2023/copc/", "dataset_epsg": 2180, "dataset_start": "2023-01-01T00:00:00", "dataset_end": "2023-12-31T00:00:00", "density_pts_m2": 21.3, "center_hint": "Central Poland flat agricultural landscape", "expected_land_cover": "flat agricultural fields; villages; limited canopy", "why": "Flat agriculture control for preventing false positive canopy prediction in open land." }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 517328.975283689040225, 409305.482318060472608 ], [ 545055.149905477534048, 409476.026036933064461 ], [ 544758.180976663716137, 442830.659390141256154 ], [ 517214.759207244787831, 442660.53776572085917 ], [ 517328.975283689040225, 409305.482318060472608 ] ] ] } }
+]
+}

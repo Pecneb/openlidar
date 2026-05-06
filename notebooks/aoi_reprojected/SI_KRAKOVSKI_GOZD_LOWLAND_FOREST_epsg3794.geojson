@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "SI_KRAKOVSKI_GOZD_LOWLAND_FOREST_epsg3794",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::3794" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "SI_KRAKOVSKI_GOZD_LOWLAND_FOREST", "country": "Slovenia", "role": "positive_core", "priority": 3, "dataset_prefix": "s3://open-lidar-data/data/SI/GURS/CLSS_2024/copc/", "dataset_epsg": 3794, "dataset_start": "2024-01-01T00:00:00", "dataset_end": "2024-12-12T00:00:00", "density_pts_m2": 33.66, "center_hint": "Krakovski gozd / lowland forest near Krka-Sava region", "expected_land_cover": "lowland forest; wetland/riparian woodland; agricultural edge", "why": "Useful lowland forest analogue for Hungary because it is not alpine and includes flat terrain/forest-edge cases." }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 521757.770089587545954, 75609.524709252640605 ], [ 536521.964076191652566, 75678.825369952246547 ], [ 536436.873615476302803, 90126.745504252612591 ], [ 521707.078604938578792, 90057.454040318727493 ], [ 521757.770089587545954, 75609.524709252640605 ] ] ] } }
+]
+}

@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "PL_UPPER_SILESIA_URBAN_INDUSTRIAL_NEGATIVE_epsg2180",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::2180" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "PL_UPPER_SILESIA_URBAN_INDUSTRIAL_NEGATIVE", "country": "Poland", "role": "negative_urban_industrial", "priority": 6, "dataset_prefix": "s3://open-lidar-data/data/PL/GUGiK/Skaning_laserowy_2023/copc/", "dataset_epsg": 2180, "dataset_start": "2023-01-01T00:00:00", "dataset_end": "2023-12-31T00:00:00", "density_pts_m2": 21.3, "center_hint": "Upper Silesia urban/industrial landscape", "expected_land_cover": "buildings; industrial areas; roads; urban trees; sparse vegetation", "why": "Hard negative AOI: rooftops and industrial structures can generate high LiDAR surfaces but should not become canopy labels." }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 489297.815919739776291, 259209.837398439645767 ], [ 510702.184080259990878, 259209.837398439645767 ], [ 510661.887643628928345, 279218.046007013879716 ], [ 489338.112356370838825, 279218.046007013879716 ], [ 489297.815919739776291, 259209.837398439645767 ] ] ] } }
+]
+}

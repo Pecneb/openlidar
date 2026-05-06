@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "PL_BIALOWIEZA_DENSE_FOREST_STRESS_epsg2180",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::2180" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "PL_BIALOWIEZA_DENSE_FOREST_STRESS", "country": "Poland", "role": "positive_stress_test", "priority": 7, "dataset_prefix": "s3://open-lidar-data/data/PL/GUGiK/Skaning_laserowy_2023/copc/", "dataset_epsg": 2180, "dataset_start": "2023-01-01T00:00:00", "dataset_end": "2023-12-31T00:00:00", "density_pts_m2": 21.3, "center_hint": "Bialowieza forest region", "expected_land_cover": "dense complex forest; mature stands; high canopy variability", "why": "Use as out-of-distribution/stress test; too dense and northern to be the core Hungary analogue." }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 814754.417753849644214, 536182.596413543447852 ], [ 841812.316598224919289, 538006.507254245691001 ], [ 839859.444316757377237, 565778.41577738057822 ], [ 812956.65472961217165, 563958.928403498604894 ], [ 814754.417753849644214, 536182.596413543447852 ] ] ] } }
+]
+}

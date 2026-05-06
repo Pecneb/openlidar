@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "SI_KOCEVJE_DENSE_MIXED_FOREST_epsg3794",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::3794" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "SI_KOCEVJE_DENSE_MIXED_FOREST", "country": "Slovenia", "role": "positive_stress_test", "priority": 6, "dataset_prefix": "s3://open-lidar-data/data/SI/GURS/CLSS_2024/copc/", "dataset_epsg": 3794, "dataset_start": "2024-01-01T00:00:00", "dataset_end": "2024-12-12T00:00:00", "density_pts_m2": 33.66, "center_hint": "Kocevje region", "expected_land_cover": "dense mature forest; closed canopy; high biomass forest", "why": "Stress-test AOI for dense forest canopy; useful for upper-range height calibration but not the first Hungary-like training core." }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 476575.687721363327, 45608.981845835223794 ], [ 503904.052351348451339, 45566.420317485928535 ], [ 503886.707318350847345, 73349.88357413187623 ], [ 476679.758817992289551, 73392.436971145682037 ], [ 476575.687721363327, 45608.981845835223794 ] ] ] } }
+]
+}

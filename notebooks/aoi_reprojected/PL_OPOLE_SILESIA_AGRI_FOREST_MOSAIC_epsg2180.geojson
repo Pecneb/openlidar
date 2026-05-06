@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "PL_OPOLE_SILESIA_AGRI_FOREST_MOSAIC_epsg2180",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::2180" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "PL_OPOLE_SILESIA_AGRI_FOREST_MOSAIC", "country": "Poland", "role": "positive_core", "priority": 4, "dataset_prefix": "s3://open-lidar-data/data/PL/GUGiK/Skaning_laserowy_2023/copc/", "dataset_epsg": 2180, "dataset_start": "2023-01-01T00:00:00", "dataset_end": "2023-12-31T00:00:00", "density_pts_m2": 21.3, "center_hint": "Opole / Silesia agricultural-forest mosaic", "expected_land_cover": "forest patches; agricultural land; settlements; roads; field-boundary vegetation", "why": "Central European agricultural/forest mosaic; useful for DSO-style vegetation monitoring around infrastructure." }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 393316.116914710553829, 276947.89653851184994 ], [ 435988.805801839218475, 276259.653397312387824 ], [ 436528.165212251420598, 320723.314173785038292 ], [ 394215.143379284709226, 321409.688109876587987 ], [ 393316.116914710553829, 276947.89653851184994 ] ] ] } }
+]
+}
